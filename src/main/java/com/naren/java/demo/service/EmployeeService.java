@@ -18,7 +18,7 @@ public class EmployeeService {
 		return employeeRepo.save(employee);
 	}
 
-	public Employee getAllEmployee(int id) {
+	public Employee getEmployee(int id) {
 		return employeeRepo.findById(id).get();
 
 	}
