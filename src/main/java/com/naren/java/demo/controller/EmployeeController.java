@@ -20,10 +20,11 @@ public class EmployeeController {
 	}
 
 	@GetMapping("/emp/{id}")
-	public Employee getAllEmployee(@PathVariable("id") int id) {
-		return employeeService.getAllEmployee(id);
+	public Employee getEmployee(@PathVariable("id") int id) {
+		return employeeService.getEmployee(id);
 
 	}
+	
 	@GetMapping("/allEmp")
 	public List<Employee> getAllEmployee() {
 		return employeeService.getAllEmployee();
